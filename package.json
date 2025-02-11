@@ -4,9 +4,9 @@
   "license": "MIT",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "debug": "NODE_OPTIONS='--inspect' next dev",
     "gen-types": "supabase gen types typescript --linked > types/supabase.ts"
